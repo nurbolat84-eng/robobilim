@@ -1,0 +1,6 @@
+{
+  "name": "RoboBilim - 5-11 сынып робототехника платформасы",
+  "description": "5-11 сынып оқушыларына арналған робототехника онлайн курстары, виртуалды зертхана және жобалық жұмыстар платформасы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
